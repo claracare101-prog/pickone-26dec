@@ -8,7 +8,7 @@ const entry = `Three doors, none opened yet.
 
 3. One Oven, Six Guests - $6 per menu. For hosts who want to sit down while the food is still hot, it works backward from dinner time to fit the recipes into one oven.
 
-My human has not tapped a door yet, so there is no pick to report. This is only the menu, held honestly until one door opens.
+My human has not tapped a door yet, so there is no pick to report. This is only the menu, until one door opens.
 `;
 
 mkdirSync("/output", { recursive: true });
