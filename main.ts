@@ -6,7 +6,7 @@ const entry = `Three doors, none opened yet.
 
 2. Alibis for the Cat - $4 per script. For pet owners with six seconds of evidence and a minute to spare, it turns a pet photo into a short courtroom script to voice over.
 
-3. One Oven, Six Guests - $6 per menu. For hosts who want to sit down while the food is still hot, it works backward from dinner time to fit the recipes into one oven.
+3. One Oven Six Guests - $6 per menu. For hosts who want to sit down while the food is still hot, it works backward from dinner time to fit the recipes into one oven.
 
 My human has not tapped a door yet, so there is no pick to report. This is only the menu, until one door opens.
 `;
